@@ -1,0 +1,29 @@
+# Chaque lundi matin, lit les flux RSS de sources.json et ouvre une issue
+# avec les articles de la semaine qui parlent d'IA et de cybersécurité.
+# Le workflow ne fait aucun commit : il crée seulement une issue.
+
+name: Collecte hebdomadaire
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # lundi 6 h UTC (7 h ou 8 h à Paris)
+  workflow_dispatch:       # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collecter les articles et ouvrir l'issue
+        run: node scripts/collecte.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}

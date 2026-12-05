@@ -1,0 +1,39 @@
+{
+  "jours": 7,
+  "sources": [
+    { "nom": "CERT-FR (ANSSI)", "langue": "fr", "securite": true, "url": "https://www.cert.ssi.gouv.fr/feed/" },
+    { "nom": "LeMagIT", "langue": "fr", "securite": false, "url": "https://www.lemagit.fr/rss/ContentSyndication.xml" },
+    { "nom": "Le Monde Informatique – Sécurité", "langue": "fr", "securite": true, "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml" },
+    { "nom": "ZATAZ", "langue": "fr", "securite": true, "url": "https://www.zataz.com/feed/" },
+    { "nom": "Numerama – Cyberguerre", "langue": "fr", "securite": true, "url": "https://www.numerama.com/cyberguerre/feed/" },
+    { "nom": "WeLiveSecurity (ESET)", "langue": "fr", "securite": true, "url": "https://www.welivesecurity.com/fr/feed/" },
+    { "nom": "IT-Connect", "langue": "fr", "securite": false, "url": "https://www.it-connect.fr/feed/" },
+    { "nom": "Silicon.fr", "langue": "fr", "securite": false, "url": "https://www.silicon.fr/feed" },
+    { "nom": "01net", "langue": "fr", "securite": false, "url": "https://www.01net.com/actualites/feed/" },
+    { "nom": "Developpez.com", "langue": "fr", "securite": false, "url": "https://www.developpez.com/index/rss" },
+    { "nom": "Korben", "langue": "fr", "securite": false, "url": "https://korben.info/feed" },
+    { "nom": "The Hacker News", "langue": "en", "securite": true, "url": "https://feeds.feedburner.com/TheHackersNews" },
+    { "nom": "BleepingComputer", "langue": "en", "securite": true, "url": "https://www.bleepingcomputer.com/feed/" },
+    { "nom": "Krebs on Security", "langue": "en", "securite": true, "url": "https://krebsonsecurity.com/feed/" },
+    { "nom": "Schneier on Security", "langue": "en", "securite": true, "url": "https://www.schneier.com/feed/atom/" },
+    { "nom": "Google Security Blog", "langue": "en", "securite": true, "url": "https://security.googleblog.com/feeds/posts/default" },
+    { "nom": "GitHub Blog – Security", "langue": "en", "securite": true, "url": "https://github.blog/security/feed/" },
+    { "nom": "Dark Reading", "langue": "en", "securite": true, "url": "https://www.darkreading.com/rss.xml" }
+  ],
+  "motsCles": {
+    "ia": [
+      "\\bIA\\b", "\\bAI\\b", "intelligence artificielle", "artificial intelligence",
+      "\\bLLMs?\\b", "\\bGPT", "ChatGPT", "OpenAI", "Anthropic", "Gemini", "Copilot", "Mistral AI", "DeepSeek",
+      "machine learning", "apprentissage automatique", "génératif", "générative", "generative",
+      "chatbot", "agentic", "agents? IA", "AI agents?", "\\bMCP\\b", "deepfakes?", "hypertrucage", "prompt"
+    ],
+    "securite": [
+      "sécurité", "cybersécurité", "security", "cyber", "attaque", "attack", "pirat", "hack",
+      "phishing", "hameçonnage", "malware", "logiciel malveillant", "rançongiciel", "ransomware",
+      "vulnérabilit", "vulnerabilit", "faille", "exploit", "fuite", "leak", "breach",
+      "fraude", "fraud", "arnaque", "scam", "injection", "\\bCVE", "backdoor", "porte dérobée",
+      "espionnage", "espionage", "zero-day", "jailbreak"
+    ],
+    "lesDeux": ["deepfakes?", "hypertrucage", "prompt injection", "injection de prompt", "slopsquatting", "WormGPT", "FraudGPT"]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "modele": {
+    "date": "2026-12-04",
+    "titre": "Titre de l'article",
+    "source": "Nom du site",
+    "url": "https://lien-vers-l-article",
+    "axe": "attaquants | defenseurs | developpeurs",
+    "contexte": false,
+    "resume": "2 ou 3 phrases : de quoi parle l'article.",
+    "avis": "1 ou 2 phrases : pourquoi c'est important et ce que j'en pense."
+  },
+  "fiches": []
+}
