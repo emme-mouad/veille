@@ -1,0 +1,38 @@
+{
+  "titre": "L'IA, une arme à double tranchant pour la cybersécurité",
+  "axes": [
+    {
+      "id": "attaquants",
+      "nom": "Attaquants",
+      "titre": "L'IA au service des attaquants",
+      "description": "Comment l'IA rend les attaques plus rapides et plus faciles à lancer.",
+      "parties": [
+        { "id": "agents", "nom": "Agents et outils d'attaque" },
+        { "id": "phishing", "nom": "Phishing et deepfakes" },
+        { "id": "failles", "nom": "Malwares et exploitation de failles" }
+      ]
+    },
+    {
+      "id": "defenseurs",
+      "nom": "Défenseurs",
+      "titre": "L'IA au service des défenseurs",
+      "description": "Comment l'IA aide à repérer, bloquer et prévenir les attaques.",
+      "parties": [
+        { "id": "detection", "nom": "Détecter et piéger les attaques" },
+        { "id": "recherche", "nom": "Trouver les failles avant les pirates" },
+        { "id": "regles", "nom": "Règles et stratégie" }
+      ]
+    },
+    {
+      "id": "developpeurs",
+      "nom": "Développeurs",
+      "titre": "L'IA chez les développeurs",
+      "description": "Ce que les assistants de code changent pour la sécurité des applications.",
+      "parties": [
+        { "id": "code", "nom": "Code généré par l'IA" },
+        { "id": "outils", "nom": "Attaques contre les outils de code" },
+        { "id": "dependances", "nom": "Paquets et extensions piégés" }
+      ]
+    }
+  ]
+}

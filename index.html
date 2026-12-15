@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=1">
+<link rel="stylesheet" href="assets/css/style.css?v=2">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -28,9 +28,10 @@
 <header class="topbar">
   <a class="topbar__name" href="https://emme-mouad.github.io/">Mouad <b>TOUNANI</b></a>
   <nav class="topbar__nav" aria-label="Sections">
-    <a href="#axes">Axes</a>
-    <a href="#methode">Méthode</a>
-    <a href="#fiches">Fiches</a>
+    <a href="#organisation">Organisation</a>
+    <a href="#schema">Schéma</a>
+    <a href="#articles">Articles</a>
+    <a href="#synthese" hidden>Synthèse</a>
   </nav>
   <a class="topbar__back" href="https://emme-mouad.github.io/">
     <svg class="icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
@@ -46,9 +47,9 @@
     <h1 class="hero__title" id="sujet-h">L'IA, une arme à double tranchant pour la <b>cybersécurité</b></h1>
     <p class="hero__lede">Comment l'intelligence artificielle change la cybersécurité : elle aide ceux qui attaquent, ceux qui défendent, et transforme la façon dont les développeurs écrivent du code.</p>
     <ul class="stats" aria-label="En chiffres">
-      <li><b data-stat="fiches">0</b><span>fiches</span></li>
+      <li><b data-stat="articles">0</b><span>articles retenus</span></li>
       <li><b data-stat="sources">0</b><span>sources suivies</span></li>
-      <li><b data-stat="maj">—</b><span>dernière fiche</span></li>
+      <li><b data-stat="maj">—</b><span>dernier article</span></li>
     </ul>
   </section>
 
@@ -58,75 +59,55 @@
     <p></p>
   </section>
 
-  <!-- Axes -->
-  <section class="card reveal" id="axes" aria-labelledby="axes-h">
-    <h2 class="card__title" id="axes-h">Les trois axes</h2>
-    <div class="axes">
-      <article class="axe" data-axe="attaquants">
-        <span class="axe__icon" aria-hidden="true">
-          <svg class="icon" width="22" height="22" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.4 3.4 8.3 8 9 4.6-.7 8-4.6 8-9V6l-8-3z"/><path d="M9 9l6 6m0-6-6 6"/></svg>
-        </span>
-        <h3 class="axe__title">L'IA au service des attaquants</h3>
-        <p>Phishing personnalisé, deepfakes, logiciels malveillants générés, recherche automatique de failles, agents qui attaquent seuls.</p>
-        <p class="axe__count"><b data-count="attaquants">0</b> fiche(s)</p>
-      </article>
-      <article class="axe" data-axe="defenseurs">
-        <span class="axe__icon" aria-hidden="true">
-          <svg class="icon" width="22" height="22" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.4 3.4 8.3 8 9 4.6-.7 8-4.6 8-9V6l-8-3z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
-        </span>
-        <h3 class="axe__title">L'IA au service des défenseurs</h3>
-        <p>Détection des attaques et des comportements anormaux, découverte de vulnérabilités avant les pirates, aide aux équipes de sécurité.</p>
-        <p class="axe__count"><b data-count="defenseurs">0</b> fiche(s)</p>
-      </article>
-      <article class="axe" data-axe="developpeurs">
-        <span class="axe__icon" aria-hidden="true">
-          <svg class="icon" width="22" height="22" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4M13.5 5l-3 14"/></svg>
-        </span>
-        <h3 class="axe__title">L'IA chez les développeurs</h3>
-        <p>Code généré vulnérable, paquets inventés par l'IA (slopsquatting), injection de prompt dans les agents et les outils de code.</p>
-        <p class="axe__count"><b data-count="developpeurs">0</b> fiche(s)</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- Méthode -->
-  <section class="card reveal" id="methode" aria-labelledby="methode-h">
-    <h2 class="card__title" id="methode-h">Méthode</h2>
+  <!-- Organisation -->
+  <section class="card reveal" id="organisation" aria-labelledby="organisation-h">
+    <h2 class="card__title" id="organisation-h">Organisation de la veille</h2>
     <ol class="steps">
       <li>
-        <h3>Sources</h3>
-        <p>Des sites spécialisés en français et en anglais, suivis par leurs flux RSS.</p>
+        <h3>Collecte</h3>
+        <p>Chaque semaine, une GitHub Action lit les flux RSS des sources et garde les articles qui parlent à la fois d'IA et de sécurité. Tout est automatique.</p>
+        <ul class="chips chips--tools"><li>Flux RSS</li><li>GitHub Actions</li></ul>
       </li>
       <li>
-        <h3>Collecte automatique</h3>
-        <p>Chaque lundi, une GitHub Action lit les flux, garde les articles de la semaine qui parlent à la fois d'IA et de sécurité, et ouvre une <a href="https://github.com/emme-mouad/veille/issues?q=label%3Aveille">issue</a> avec la liste. Simple filtre par mots-clés, sans IA.</p>
+        <h3>Triage</h3>
+        <p>Un assistant IA fait un pré-tri : il retire les doublons et le hors-sujet, puis regroupe le reste par axe. Je choisis ensuite les articles à garder selon trois critères : lien avec le sujet, source fiable, information nouvelle.</p>
+        <ul class="chips chips--tools"><li>Mots-clés</li><li>Pré-tri par IA</li><li>Choix personnel</li></ul>
       </li>
       <li>
-        <h3>Sélection et lecture</h3>
-        <p>Je choisis les articles les plus importants pour le sujet et je les lis en entier.</p>
+        <h3>Stockage</h3>
+        <p>Les listes complètes sont archivées <a href="https://github.com/emme-mouad/veille/issues?q=label%3Aveille">semaine par semaine</a>. Les articles retenus sont rangés ici avec leur axe, leurs mots-clés, un résumé et mon avis.</p>
+        <ul class="chips chips--tools"><li>GitHub Issues</li><li>JSON</li></ul>
       </li>
       <li>
-        <h3>Fiche</h3>
-        <p>Pour chaque article retenu : un résumé et mon avis, classés dans l'un des trois axes.</p>
+        <h3>Diffusion</h3>
+        <p>Les articles sont publiés sur ce site, relié à mon portfolio, et les plus importants sont partagés sur <a href="https://www.linkedin.com/in/mouad-tounani-312a82385/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
+        <ul class="chips chips--tools"><li>GitHub Pages</li><li>LinkedIn</li></ul>
       </li>
     </ol>
 
-    <h3 class="sub-title">Sources suivies</h3>
-    <div class="sources">
-      <div>
-        <p class="sources__lang">En français</p>
-        <ul class="chips" data-sources="fr"></ul>
+    <details class="sources">
+      <summary>Voir les <span data-stat="sources">0</span> sources suivies</summary>
+      <div class="sources__grid">
+        <div>
+          <p class="sources__lang">En français</p>
+          <ul class="chips" data-sources="fr"></ul>
+        </div>
+        <div>
+          <p class="sources__lang">En anglais</p>
+          <ul class="chips" data-sources="en"></ul>
+        </div>
       </div>
-      <div>
-        <p class="sources__lang">En anglais</p>
-        <ul class="chips" data-sources="en"></ul>
-      </div>
-    </div>
+    </details>
+  </section>
 
-    <h3 class="sub-title">Outils</h3>
-    <ul class="chips chips--tools">
-      <li>Flux RSS</li><li>GitHub Actions</li><li>GitHub Issues</li><li>GitHub Pages</li>
-    </ul>
+  <!-- Schéma : construit à partir de theme.json et de fiches.json -->
+  <section class="card reveal" id="schema" aria-labelledby="schema-h">
+    <h2 class="card__title" id="schema-h">Schéma du sujet</h2>
+    <p class="intro">Le sujet est découpé en trois axes, et chaque axe en parties. Les articles retenus se placent dans la partie qu'ils illustrent.</p>
+    <div class="schema">
+      <p class="schema__racine">L'IA, une arme à double tranchant pour la cybersécurité</p>
+      <div class="schema__axes" data-schema></div>
+    </div>
   </section>
 
   <!-- Contexte : fiches marquées "contexte": true (événements passés). -->
@@ -136,22 +117,29 @@
     <div class="fiches" data-liste="contexte"></div>
   </section>
 
-  <!-- Fiches -->
-  <section class="card reveal" id="fiches" aria-labelledby="fiches-h">
+  <!-- Articles -->
+  <section class="card reveal" id="articles" aria-labelledby="articles-h">
     <div class="card__head">
-      <h2 class="card__title" id="fiches-h">Fiches de veille</h2>
-      <div class="filters" role="tablist" aria-label="Filtrer par axe">
-        <button type="button" class="filter" role="tab" aria-selected="true" data-filtre="tous">Toutes</button>
-        <button type="button" class="filter" role="tab" aria-selected="false" data-filtre="attaquants">Attaquants</button>
-        <button type="button" class="filter" role="tab" aria-selected="false" data-filtre="defenseurs">Défenseurs</button>
-        <button type="button" class="filter" role="tab" aria-selected="false" data-filtre="developpeurs">Développeurs</button>
-      </div>
+      <h2 class="card__title" id="articles-h">Articles</h2>
+      <div class="filters" role="group" aria-label="Filtrer par axe" data-filtres hidden></div>
     </div>
-    <div class="fiches" data-liste="fiches"></div>
-    <p class="empty" hidden>Les premières fiches arrivent bientôt.</p>
+    <div class="outils" data-outils hidden>
+      <label class="champ champ--recherche">
+        <span class="sr-only">Rechercher un article</span>
+        <svg class="icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <input type="search" placeholder="Rechercher un mot-clé, une source…" data-recherche>
+      </label>
+      <label class="champ">
+        <span class="sr-only">Filtrer par mois</span>
+        <select data-mois><option value="">Tous les mois</option></select>
+      </label>
+      <p class="outils__total" data-total aria-live="polite"></p>
+    </div>
+    <div class="fiches" data-liste="articles"></div>
+    <p class="empty" data-vide hidden>Les premiers articles arrivent bientôt.</p>
   </section>
 
-  <!-- Synthèse : à écrire en fin de veille, puis retirer l'attribut hidden. -->
+  <!-- Synthèse : à écrire à la fin de la veille, puis retirer l'attribut hidden. -->
   <section class="card reveal" id="synthese" aria-labelledby="synthese-h" hidden>
     <h2 class="card__title" id="synthese-h">Synthèse</h2>
     <p></p>
@@ -163,6 +151,6 @@
   </footer>
 </main>
 
-<script src="assets/js/main.js?v=1"></script>
+<script src="assets/js/main.js?v=2"></script>
 </body>
 </html>

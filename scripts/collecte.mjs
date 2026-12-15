@@ -2,8 +2,8 @@
 //
 // Lit les flux RSS/Atom de sources.json, garde les articles des N derniers jours
 // qui parlent à la fois d'IA et de sécurité, puis ouvre une issue GitHub avec la
-// liste des articles candidats (cases à cocher). Aucune IA dans la chaîne : c'est
-// un simple filtre par mots-clés. Le script ne fait aucun commit.
+// liste des articles candidats. La collecte n'utilise pas d'IA : c'est un simple
+// filtre par mots-clés. Le script ne fait aucun commit.
 //
 // Utilisation :
 //   node scripts/collecte.mjs --dry-run   affiche l'issue sans la créer (test en local)
@@ -151,12 +151,12 @@ const titre = `Veille – semaine ${semaine} (${annee})`;
 const lignes = [
   `**${total} article${total > 1 ? 's' : ''}** trouvé${total > 1 ? 's' : ''} du ${long(depuis)} au ${long(maintenant)}, dans ${avec.length} source${avec.length > 1 ? 's' : ''} sur ${resultats.length}.`,
   '',
-  'Coche les articles intéressants, lis-les, puis ajoute une fiche dans `fiches.json` (voir le README). Ferme l’issue quand c’est fait.',
+  'Liste complète de la semaine, gardée comme archive. Les articles retenus après le tri sont publiés sur https://emme-mouad.github.io/veille/.',
   '',
 ];
 for (const r of avec) {
   lignes.push(`### ${r.source.nom}${r.source.langue === 'en' ? ' 🇬🇧' : ''}`);
-  for (const a of r.articles) lignes.push(`- [ ] [${md(a.titre)}](${a.url}) · _${court(a.date)}_`);
+  for (const a of r.articles) lignes.push(`- [${md(a.titre)}](${a.url}) · _${court(a.date)}_`);
   lignes.push('');
 }
 if (!total) lignes.push('_Aucun article cette semaine avec les mots-clés actuels._', '');
