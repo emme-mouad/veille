@@ -12,5 +12,19 @@
     "resume": "2 ou 3 phrases : de quoi parle l'article.",
     "avis": "1 ou 2 phrases : pourquoi c'est important et ce que j'en pense."
   },
-  "fiches": []
+  "fiches": [
+    {
+      "date": "2026-12-07",
+      "titre": "« Pas une menace immédiate » : OpenAI et Anthropic découvrent des failles cachées dans le chiffrement d’Internet",
+      "source": "01net",
+      "langue": "fr",
+      "url": "https://www.01net.com/actualites/pas-une-menace-immediate-openai-et-anthropic-decouvrent-des-failles-cachees-dans-le-chiffrement-dinternet.html",
+      "axe": "defenseurs",
+      "partie": "recherche",
+      "motsCles": ["chiffrement", "post-quantique", "NSA", "OpenAI", "Anthropic"],
+      "contexte": false,
+      "resume": "Le 5 décembre 2026, OpenAI et Anthropic ont confirmé que leurs IA avaient trouvé des faiblesses dans certains algorithmes de chiffrement qui protègent Internet, en testant des modèles pas encore publiés. Ces failles se trouvent dans les mathématiques de ces algorithmes : elles ont toujours existé, mais personne ne les avait vues avant l'IA. Les deux entreprises avaient d'abord prévenu le gouvernement américain, ce qui explique l'alerte de la NSA qui demande d'accélérer le passage à la cryptographie post-quantique, même s'il n'y a pas de menace immédiate selon elles.",
+      "avis": "Ce qui me marque, c'est que la même IA qui a trouvé ces failles pourrait aussi aider un pirate ou un État à les exploiter : c'est exactement le « double tranchant » de mon sujet. Ici, heureusement, elles ont été signalées avant d'être rendues publiques, ce qui laisse le temps de se protéger."
+    }
+  ]
 }
