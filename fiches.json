@@ -25,6 +25,19 @@
       "contexte": false,
       "resume": "Le 5 décembre 2026, OpenAI et Anthropic ont confirmé que leurs IA avaient trouvé des faiblesses dans certains algorithmes de chiffrement qui protègent Internet, en testant des modèles pas encore publiés. Ces failles se trouvent dans les mathématiques de ces algorithmes : elles ont toujours existé, mais personne ne les avait vues avant l'IA. Les deux entreprises avaient d'abord prévenu le gouvernement américain, ce qui explique l'alerte de la NSA qui demande d'accélérer le passage à la cryptographie post-quantique, même s'il n'y a pas de menace immédiate selon elles.",
       "avis": "Ce qui me marque, c'est que la même IA qui a trouvé ces failles pourrait aussi aider un pirate ou un État à les exploiter : c'est exactement le « double tranchant » de mon sujet. Ici, heureusement, elles ont été signalées avant d'être rendues publiques, ce qui laisse le temps de se protéger."
+    },
+    {
+      "date": "2026-12-22",
+      "titre": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
+      "source": "Le Monde Informatique",
+      "langue": "fr",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-par-agents-ia-l-anssi-appelle-a-anticiper-des-coupures-d-internet",
+      "axe": "attaquants",
+      "partie": "agents",
+      "motsCles": ["agents IA", "ANSSI", "France", "correctifs", "Australie"],
+      "contexte": false,
+      "resume": "Le 21 décembre 2026, l'ANSSI et quatre autres services français ont publié une alerte sur les agents IA utilisés par des pirates. Plusieurs incidents ont déjà touché différents secteurs en France. Ces outils enchaînent seuls les étapes d'une attaque et la rendent accessible à des non-experts. Une faille a même été visée 13 h 30 après la publication de son correctif. Les autorités demandent donc de corriger plus vite, de limiter ce qui est exposé et de pouvoir s'isoler d'Internet sans délai.",
+      "avis": "Cette alerte montre que la menace est déjà là. En Australie, plus de 90 organisations ont été touchées en décembre, même si le rôle de l'IA n'est pas prouvé dans chaque cas. Ce qui me marque, c'est que ces outils servent aussi aux chercheurs en sécurité : tout dépend de qui les utilise."
     }
   ]
 }
